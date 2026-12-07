@@ -24,7 +24,7 @@ get_header();
     <p><?php esc_html_e( 'Habit trackers for a month, a year or a 66-day challenge. Trackers for 75 Soft and 75 Medium. Morning routine charts, chore charts and habit trackers for kids. Weekly planners, meal planners, budget planners and reading logs. Most downloads are small packs of five to ten pages: the main tracker, plus the planning and review pages that help it last past the second week.', 'tick-bloom' ); ?></p>
 
     <h2><?php esc_html_e( 'How each printable is made', 'tick-bloom' ); ?></h2>
-    <p><?php esc_html_e( 'Every pack is designed from scratch for paper. Before it goes live we print it at home on A4 and on US Letter to check that nothing is cut off, that the boxes are big enough for a pen, and that the low-ink version is still easy to read in black and white. Pages for children use short words and pictures, so they can follow them with little help.', 'tick-bloom' ); ?></p>
+    <p><?php esc_html_e( 'Every pack is designed from scratch for paper. Before it goes live we check every page at A4 and US Letter size to make sure nothing is cut off, that the boxes are big enough for a pen, and that the low-ink version is still easy to read in black and white. Pages for children use short words and pictures, so they can follow them with little help.', 'tick-bloom' ); ?></p>
     <p><?php esc_html_e( 'When we find a mistake, or a reader tells us about one, we fix the file and replace it. The article that goes with each printable is updated at the same time.', 'tick-bloom' ); ?></p>
 
     <h2><?php esc_html_e( 'What we will not do', 'tick-bloom' ); ?></h2>
