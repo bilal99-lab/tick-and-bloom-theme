@@ -27,6 +27,7 @@ get_header();
     <div class="tb-fp-new">
       <?php
       $tb_new = array(
+        array( 'bedtime-routine-chart', 'Bedtime Routine Chart Pack', 'Picture chart, weekly checklist, wind-down clock, make-your-own cards, star chart and story log. 6 pages.' ),
         array( 'ramadan-planner', 'Ramadan Planner Pack', 'Intentions, 30-day tracker, Quran tracker, daily page, meals, zakat, last ten nights and Eid. 8 pages.' ),
         array( '2027-planner', '2027 Planner Pack', 'Year at a glance, goals, important dates and twelve dated monthly calendars. 16 pages.' ),
         array( '2027-habit-tracker', '2027 Habit Tracker Pack', 'Year tracker, habit plan, monthly check-ins and a year in review. 5 pages.' ),
