@@ -27,6 +27,7 @@ get_header();
     <div class="tb-fp-new">
       <?php
       $tb_new = array(
+        array( '2027-planner', '2027 Planner Pack', 'Year at a glance, goals, important dates and twelve dated monthly calendars. 16 pages.' ),
         array( '2027-habit-tracker', '2027 Habit Tracker Pack', 'Year tracker, habit plan, monthly check-ins and a year in review. 5 pages.' ),
         array( 'chore-chart-for-kids', 'Kids Chore Chart Pack', 'Weekly chart, chores by age, reward menu, monthly chart and job cards. 5 pages.' ),
         array( 'kids-morning-routine-chart', 'Kids Morning Routine Pack', 'Checklist, picture cards, night-before list, 20-star chart and weekend routine. 5 pages.' ),
